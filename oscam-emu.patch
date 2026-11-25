@@ -1,5 +1,5 @@
-patch version: 2.26.11-11991-802 (efe064ec)
-patch date: 2026-11-19 15:40:24 UTC (+00:00)
+patch version: 2.26.11-11991-802 (4374cc52)
+patch date: 2026-11-25 21:16:21 UTC (+00:00)
 ---
 diff --git a/CMakeLists.txt b/CMakeLists.txt
 index 5c0efd4e..9e4e959e 100644
@@ -156,7 +156,7 @@ index 03c70f7d..9b99c3c4 100644
        readers: READER_NAGRA READER_NAGRA_MERLIN READER_IRDETO READER_CONAX READER_CRYPTOWORKS READER_SECA READER_VIACCESS READER_VIDEOGUARD READER_DRE READER_TONGFANG READER_BULCRYPT READER_GRIFFIN READER_DGCRYPT
   card_readers: CARDREADER_PHOENIX CARDREADER_INTERNAL CARDREADER_SC8IN1 CARDREADER_MP35 CARDREADER_SMARGO CARDREADER_DB2COM CARDREADER_STAPI CARDREADER_STAPI5 CARDREADER_STINGER CARDREADER_DRECAS
 diff --git a/README.md b/README.md
-index db5d4d0c..5d514452 100644
+index dc13a255..30332f7a 100644
 --- a/README.md
 +++ b/README.md
 @@ -1,79 +1,110 @@
@@ -165,21 +165,21 @@ index db5d4d0c..5d514452 100644
 +========================================
 +[![build](https://github.com/oscam-mirror/oscam-emu/actions/workflows/build-oscam.yml/badge.svg)](https://github.com/oscam-mirror/oscam-emu/actions/workflows/build-oscam.yml) [![sync](https://github.com/oscam-mirror/oscam-emu/actions/workflows/sync-gitlab.yml/badge.svg)](https://github.com/oscam-mirror/oscam-emu/actions/workflows/sync-gitlab.yml) [![patch](https://github.com/oscam-mirror/oscam-emu/actions/workflows/create-patch.yml/badge.svg)](https://github.com/oscam-mirror/oscam-emu/actions/workflows/create-patch.yml)
  
--[![GitLab Last Commit](https://img.shields.io/gitlab/last-commit/11?gitlab_url=https%3A%2F%2Fgit.streamboard.tv&style=for-the-badge)](https://git.streamboard.tv/common/oscam/-/commits/master)
--[![GitLab Tag](https://img.shields.io/gitlab/v/tag/11?gitlab_url=https%3A%2F%2Fgit.streamboard.tv&style=for-the-badge)](https://git.streamboard.tv/common/oscam/-/tags)
--[![GitLab License](https://img.shields.io/gitlab/license/11?gitlab_url=https%3A%2F%2Fgit.streamboard.tv&style=for-the-badge)](https://git.streamboard.tv/common/oscam/-/blob/master/COPYING)
+-[![GitLab Last Commit](https://img.shields.io/gitlab/last-commit/11?gitlab_url=https%3A%2F%2Fgit.streamboard.info&style=for-the-badge)](https://git.streamboard.info/common/oscam/-/commits/master)
+-[![GitLab Tag](https://img.shields.io/gitlab/v/tag/11?gitlab_url=https%3A%2F%2Fgit.streamboard.info&style=for-the-badge)](https://git.streamboard.info/common/oscam/-/tags)
+-[![GitLab License](https://img.shields.io/gitlab/license/11?gitlab_url=https%3A%2F%2Fgit.streamboard.info&style=for-the-badge)](https://git.streamboard.info/common/oscam/-/blob/master/COPYING)
 +Wiki
 +====
-+https://git.streamboard.tv/common/oscam/-/wikis/home
++https://git.streamboard.info/common/oscam/-/wikis/home
  
 -## Quick links
 +License
 +=======
  
--- [Releases](https://git.streamboard.tv/common/oscam/-/commits/master)
--- [GitLab repository](https://git.streamboard.tv/common/oscam)
--- [Wiki](https://git.streamboard.tv/common/oscam/-/wikis/home)
--- [Issue tracker](https://git.streamboard.tv/common/oscam/-/issues)
+-- [Releases](https://git.streamboard.info/common/oscam/-/commits/master)
+-- [GitLab repository](https://git.streamboard.info/common/oscam)
+-- [Wiki](https://git.streamboard.info/common/oscam/-/wikis/home)
+-- [Issue tracker](https://git.streamboard.info/common/oscam/-/issues)
 -- [Support forum](https://board.streamboard.tv/forum/)
 +OSCam-Emu: Open Source CAM with Emulator
 +Copyright (C) 2009-2026 OSCam-Emu developers
@@ -189,7 +189,7 @@ index db5d4d0c..5d514452 100644
 +has been extended and worked on by many more since then.
  
 -For the latest changes and release history, see the
--[OSCam commits](https://git.streamboard.tv/common/oscam/-/commits/master) page.
+-[OSCam commits](https://git.streamboard.info/common/oscam/-/commits/master) page.
 +This program is free software: you can redistribute it and/or modify
 +it under the terms of the GNU General Public License as published by
 +the Free Software Foundation, either version 3 of the License, or
@@ -201,7 +201,7 @@ index db5d4d0c..5d514452 100644
 +MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 +GNU General Public License for more details.
  
--Project page: [git.streamboard.tv/common/oscam](https://git.streamboard.tv/common/oscam)
+-Project page: [git.streamboard.info/common/oscam](https://git.streamboard.info/common/oscam)
 +You should have received a copy of the GNU General Public License
 +along with this program.  If not, see <http://www.gnu.org/licenses/>.
  
@@ -214,7 +214,7 @@ index db5d4d0c..5d514452 100644
 -modules, and platform-specific or distribution-specific notes, please
 -refer to the OSCam wiki:
  
--- [Wiki Home](https://git.streamboard.tv/common/oscam/-/wikis/home)
+-- [Wiki Home](https://git.streamboard.info/common/oscam/-/wikis/home)
 +Version history
 +===============
  
@@ -247,10 +247,10 @@ index db5d4d0c..5d514452 100644
  
 -You should have received a copy of the GNU General Public License along with
 -this program. If not, see <https://www.gnu.org/licenses/>.
-+https://git.streamboard.tv/common/oscam/-/wikis/BuildingOscam
++https://git.streamboard.info/common/oscam/-/wikis/BuildingOscam
  
 -For the full text of the license, please see the
--[COPYING](https://git.streamboard.tv/common/oscam/-/blob/master/COPYING)
+-[COPYING](https://git.streamboard.info/common/oscam/-/blob/master/COPYING)
 -file in the OSCam repository.
 +For more information and examples on using the build system, please
 +see README.build and README.config files.
@@ -261,26 +261,26 @@ index db5d4d0c..5d514452 100644
 +Building OSCam-Emu for different CPUs (cross-compilation)
 +=====================================================
  
--- Browse the existing [issues](https://git.streamboard.tv/common/oscam/-/issues)
+-- Browse the existing [issues](https://git.streamboard.info/common/oscam/-/issues)
 -  and open a new issue if you find a bug or have a feature request.
--- Fork the [GitLab repository](https://git.streamboard.tv/common/oscam),
+-- Fork the [GitLab repository](https://git.streamboard.info/common/oscam),
 -  create a topic branch, and submit a merge request.
--- Check the [OSCam wiki](https://git.streamboard.tv/common/oscam/-/wikis/home)
+-- Check the [OSCam wiki](https://git.streamboard.info/common/oscam/-/wikis/home)
 -  for additional project information and guidelines.
 +First you need to install the target CPU toolchain. Already built toolchains
 +for various architectures can be downloaded from:
  
 -## Help and Support
-+    https://git.streamboard.tv/common/oscam/-/wikis/CrossCompiling
++    https://git.streamboard.info/common/oscam/-/wikis/CrossCompiling
  
 -- Man pages and text documentation are available in the
 -  `Distribution/doc` directory of the source tree.
 -- For bug reports and feature requests, please use the
--  [GitLab issue tracker](https://git.streamboard.tv/common/oscam/-/issues).
+-  [GitLab issue tracker](https://git.streamboard.info/common/oscam/-/issues).
 -- For community help and general discussion (mainly German and English),
 -  visit the [support forum](https://board.streamboard.tv/forum/).
 -- For configuration guides and examples, FAQs, and detailed documentation, see the
--  [OSCam wiki](https://git.streamboard.tv/common/oscam/-/wikis/home).
+-  [OSCam wiki](https://git.streamboard.info/common/oscam/-/wikis/home).
 +In order to cross compile OSCam-Emu you need to set CROSS variable when
 +running make. For example to compile for SH4 architecture you need
 +to run: `make CROSS=sh4-linux-` or if your cross compilers are not
@@ -452,16 +452,16 @@ index 4cda2edd..6cd27dae 100644
  
  #endif
 diff --git a/globals.h b/globals.h
-index f6be06fa..71fb67bc 100644
+index f22cbf9e..42599589 100644
 --- a/globals.h
 +++ b/globals.h
 @@ -368,9 +368,9 @@
  /* ===========================
   *			constants
   * =========================== */
--#define SCM_URL					"https://git.streamboard.tv/common/oscam"
+-#define SCM_URL					"https://git.streamboard.info/common/oscam"
 +#define SCM_URL					"https://github.com/oscam-mirror/oscam-emu"
- #define WIKI_URL				"https://git.streamboard.tv/common/oscam/-/wikis"
+ #define WIKI_URL				"https://git.streamboard.info/common/oscam/-/wikis"
 -#define BOARD_URL				"https://board.streamboard.tv"
 +#define BOARD_URL				"https://github.com/oscam-mirror/oscam-emu/discussions"
  #ifndef CS_VERSION
