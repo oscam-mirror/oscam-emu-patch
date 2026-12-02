@@ -1,5 +1,5 @@
-patch version: 2.26.11-11991-802 (4374cc52)
-patch date: 2026-11-25 21:16:21 UTC (+00:00)
+patch version: 2.26.12-11996-802 (c337d6c2)
+patch date: 2026-12-02 01:51:28 UTC (+00:00)
 ---
 diff --git a/CMakeLists.txt b/CMakeLists.txt
 index 5c0efd4e..9e4e959e 100644
@@ -452,7 +452,7 @@ index 4cda2edd..6cd27dae 100644
  
  #endif
 diff --git a/globals.h b/globals.h
-index f22cbf9e..42599589 100644
+index 20471ad6..5c11acb2 100644
 --- a/globals.h
 +++ b/globals.h
 @@ -368,9 +368,9 @@
@@ -465,7 +465,7 @@ index f22cbf9e..42599589 100644
 -#define BOARD_URL				"https://board.streamboard.tv"
 +#define BOARD_URL				"https://github.com/oscam-mirror/oscam-emu/discussions"
  #ifndef CS_VERSION
- #define CS_VERSION				"2.26.11-11991"
+ #define CS_VERSION				"2.26.12-11996"
  #endif
 @@ -407,14 +407,18 @@
  #define CS_ECM_RINGBUFFER_MAX	0x10	// max size for ECM last responsetimes ringbuffer. Keep this set to power of 2 values!
@@ -11798,7 +11798,7 @@ index 7bdc6da3..bd13862c 100644
  										if(ok == 0)
  										{
 diff --git a/module-webif.c b/module-webif.c
-index b8f1939e..d472bdd0 100644
+index df9e4f92..8ffa4870 100644
 --- a/module-webif.c
 +++ b/module-webif.c
 @@ -203,8 +203,9 @@ static void tpl_add_group_limit_vars(struct templatevars *vars)
@@ -11876,7 +11876,7 @@ index b8f1939e..d472bdd0 100644
  	case R_CS378X :
  		tpl_addVar(vars, TPLAPPEND, "READERDEPENDINGCONFIG", tpl_getTpl(vars, "READERCONFIGCS378XBIT"));
  		break;
-@@ -5395,9 +5423,34 @@ static char *send_oscam_entitlement(struct templatevars *vars, struct uriparams
+@@ -5394,9 +5422,34 @@ static char *send_oscam_entitlement(struct templatevars *vars, struct uriparams
  
  					tpl_addVar(vars, TPLAPPEND, "LOGHISTORY", "<BR><BR>New Structure:<BR>");
  					char tbuffer[83];
@@ -11911,7 +11911,7 @@ index b8f1939e..d472bdd0 100644
  						localtime_r(&item->start, &start_t);
  						localtime_r(&item->end, &end_t);
  
-@@ -5894,6 +5947,9 @@ static char *send_oscam_status(struct templatevars * vars, struct uriparams * pa
+@@ -5893,6 +5946,9 @@ static char *send_oscam_status(struct templatevars * vars, struct uriparams * pa
  						filtered = (type == cl->typ) || (type == 'x' && (cl->typ == 'p' || cl->typ == 'r') && (cl->reader && cl->reader->cacheex.mode));
  #else
  						filtered = (type == cl->typ);
@@ -11921,7 +11921,7 @@ index b8f1939e..d472bdd0 100644
  #endif
  					}
  				}
-@@ -7506,6 +7562,9 @@ static char *send_oscam_files(struct templatevars * vars, struct uriparams * par
+@@ -7505,6 +7561,9 @@ static char *send_oscam_files(struct templatevars * vars, struct uriparams * par
  		{ "stats.info",      MNU_GBX_FSTAINF,   FTYPE_GBOX },     // id 27
  		{ "expired.info",    MNU_GBX_FEXPINF,   FTYPE_GBOX },     // id 28
  		{ "info.log",        MNU_GBX_INFOLOG,   FTYPE_GBOX },     // id 29
@@ -11931,7 +11931,7 @@ index b8f1939e..d472bdd0 100644
  #endif
  		{ NULL, 0, 0 },
  	};
-@@ -7978,7 +8037,11 @@ static char *send_oscam_EMM_running(struct templatevars * vars, struct uriparams
+@@ -7977,7 +8036,11 @@ static char *send_oscam_EMM_running(struct templatevars * vars, struct uriparams
  		else if(!proxy && rdr->csystem_active)     // local active reader
  		{
  			csystem = rdr->csystem;
@@ -11944,7 +11944,7 @@ index b8f1939e..d472bdd0 100644
  		}
  
  		if(csystem)
-@@ -9279,7 +9342,11 @@ static int32_t readRequest(FILE * f, IN_ADDR_T in, char **result, int8_t forcePl
+@@ -9278,7 +9341,11 @@ static int32_t readRequest(FILE * f, IN_ADDR_T in, char **result, int8_t forcePl
  	int32_t fd;
  	int8_t allocation_failed = 0;
  	struct timespec deadline;
