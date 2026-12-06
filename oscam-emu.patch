@@ -1,5 +1,5 @@
-patch version: 2.26.12-12034-802 (029e8818)
-patch date: 2026-12-06 06:53:13 UTC (+00:00)
+patch version: 2.26.12-12038-802 (7bc150ea)
+patch date: 2026-12-06 20:12:56 UTC (+00:00)
 ---
 diff --git a/CMakeLists.txt b/CMakeLists.txt
 index f5fe90a2..4c031a4f 100644
@@ -452,7 +452,7 @@ index 4cda2edd..6cd27dae 100644
  
  #endif
 diff --git a/globals.h b/globals.h
-index 93eb0d58..f3fd678b 100644
+index 2bb0fb72..284157ca 100644
 --- a/globals.h
 +++ b/globals.h
 @@ -368,9 +368,9 @@
@@ -465,7 +465,7 @@ index 93eb0d58..f3fd678b 100644
 -#define BOARD_URL				"https://board.streamboard.tv"
 +#define BOARD_URL				"https://github.com/oscam-mirror/oscam-emu/discussions"
  #ifndef CS_VERSION
- #define CS_VERSION				"2.26.12-12034"
+ #define CS_VERSION				"2.26.12-12038"
  #endif
 @@ -407,14 +407,18 @@
  #define CS_ECM_RINGBUFFER_MAX	0x10	// max size for ECM last responsetimes ringbuffer. Keep this set to power of 2 values!
@@ -10488,10 +10488,10 @@ index 7b048140..29f96e4e 100644
  int nc_des_encrypt(uint8_t *buffer, int len, uint8_t *deskey);
  int nc_des_decrypt(uint8_t *buffer, int len, uint8_t *deskey);
 diff --git a/module-newcamd.c b/module-newcamd.c
-index 0c3fd9e9..a92471b5 100644
+index 19803f86..f2878181 100644
 --- a/module-newcamd.c
 +++ b/module-newcamd.c
-@@ -1118,6 +1118,13 @@ static int8_t newcamd_auth_client(IN_ADDR_T ip, uint8_t *deskey)
+@@ -1237,6 +1237,13 @@ static int8_t newcamd_auth_client(IN_ADDR_T ip, uint8_t *deskey)
  			// set userfilter for au enabled clients
  			if(aureader)
  			{
@@ -10505,7 +10505,7 @@ index 0c3fd9e9..a92471b5 100644
  				mk_user_au_ftab(aureader, &usr_filter);
  			}
  
-@@ -1184,7 +1191,7 @@ static int8_t newcamd_auth_client(IN_ADDR_T ip, uint8_t *deskey)
+@@ -1303,7 +1310,7 @@ static int8_t newcamd_auth_client(IN_ADDR_T ip, uint8_t *deskey)
  					uint32_t rprid;
  					found = 0;
  
