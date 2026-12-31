@@ -1,5 +1,5 @@
-patch version: 2.26.12-12100-802 (90a6f65a)
-patch date: 2026-12-31 05:48:54 UTC (+00:00)
+patch version: 2.26.12-12102-802 (5e05f4d5)
+patch date: 2026-12-31 23:21:17 UTC (+00:00)
 ---
 diff --git a/CMakeLists.txt b/CMakeLists.txt
 index f5fe90a2..4c031a4f 100644
@@ -452,7 +452,7 @@ index 4cda2edd..6cd27dae 100644
  
  #endif
 diff --git a/globals.h b/globals.h
-index 0e275f73..67111616 100644
+index bb83284a..04375396 100644
 --- a/globals.h
 +++ b/globals.h
 @@ -368,9 +368,9 @@
@@ -465,7 +465,7 @@ index 0e275f73..67111616 100644
 -#define BOARD_URL				"https://board.streamboard.tv"
 +#define BOARD_URL				"https://github.com/oscam-mirror/oscam-emu/discussions"
  #ifndef CS_VERSION
- #define CS_VERSION				"2.26.12-12100"
+ #define CS_VERSION				"2.26.12-12102"
  #endif
 @@ -407,14 +407,18 @@
  #define CS_ECM_RINGBUFFER_MAX	0x10	// max size for ECM last responsetimes ringbuffer. Keep this set to power of 2 values!
@@ -10488,7 +10488,7 @@ index 7b048140..29f96e4e 100644
  int nc_des_encrypt(uint8_t *buffer, int len, uint8_t *deskey);
  int nc_des_decrypt(uint8_t *buffer, int len, uint8_t *deskey);
 diff --git a/module-newcamd.c b/module-newcamd.c
-index 009a2bd5..18d7db79 100644
+index 5bd74d91..994bcb93 100644
 --- a/module-newcamd.c
 +++ b/module-newcamd.c
 @@ -1241,6 +1241,13 @@ static int8_t newcamd_auth_client(IN_ADDR_T ip, uint8_t *deskey)
@@ -11965,10 +11965,10 @@ index da52045e..5b825549 100644
  	char buf2[1024];
  #ifdef WITH_SSL
 diff --git a/oscam-chk.c b/oscam-chk.c
-index cabe876a..2dedf17f 100644
+index c88c0b3d..55e8a059 100644
 --- a/oscam-chk.c
 +++ b/oscam-chk.c
-@@ -873,7 +873,7 @@ int32_t matching_reader(ECM_REQUEST *er, struct s_reader *rdr)
+@@ -876,7 +876,7 @@ int32_t matching_reader(ECM_REQUEST *er, struct s_reader *rdr)
  		return 0;
  	}
  
@@ -11977,7 +11977,7 @@ index cabe876a..2dedf17f 100644
  	{
  		if (!rdr->csystem)
  			{ return 0; }
-@@ -911,7 +911,7 @@ int32_t matching_reader(ECM_REQUEST *er, struct s_reader *rdr)
+@@ -914,7 +914,7 @@ int32_t matching_reader(ECM_REQUEST *er, struct s_reader *rdr)
  	}
  
  	// Checking ident:
@@ -11986,7 +11986,7 @@ index cabe876a..2dedf17f 100644
  	{
  		cs_log_dbg(D_TRACE, "r-filter reader %s", rdr->label);
  		return (0);
-@@ -972,7 +972,7 @@ int32_t matching_reader(ECM_REQUEST *er, struct s_reader *rdr)
+@@ -975,7 +975,7 @@ int32_t matching_reader(ECM_REQUEST *er, struct s_reader *rdr)
  	}
  
  	// Checking entitlements:
@@ -11995,7 +11995,7 @@ index cabe876a..2dedf17f 100644
  	{
  		LL_ITER itr = ll_iter_create(rdr->ll_entitlements);
  		S_ENTITLEMENT *item;
-@@ -1153,7 +1153,7 @@ int32_t chk_caid(uint16_t caid, CAIDTAB *ctab)
+@@ -1156,7 +1156,7 @@ int32_t chk_caid(uint16_t caid, CAIDTAB *ctab)
  
  int32_t chk_caid_rdr(struct s_reader *rdr, uint16_t caid)
  {
@@ -12084,7 +12084,7 @@ index 743095fb..801e2719 100644
  
  void ftab_fn(const char *token, char *value, void *setting, long ftab_type, FILE *f);
 diff --git a/oscam-ecm.c b/oscam-ecm.c
-index 26c41bdb..69da0ca6 100644
+index 545356e1..b6579b0e 100644
 --- a/oscam-ecm.c
 +++ b/oscam-ecm.c
 @@ -2489,6 +2489,10 @@ int32_t write_ecm_answer(struct s_reader *reader, ECM_REQUEST *er, int8_t rc, ui
@@ -12118,7 +12118,7 @@ index 26c41bdb..69da0ca6 100644
  		{
  #ifdef CS_CACHEEX_AIO
  			int32_t ecmtime = ea->ecm_time;
-@@ -3338,7 +3344,9 @@ void get_cw(struct s_client *client, ECM_REQUEST *er)
+@@ -3350,7 +3356,9 @@ void get_cw(struct s_client *client, ECM_REQUEST *er)
  	}
  
  	// Check for odd/even byte
