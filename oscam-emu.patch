@@ -1,5 +1,5 @@
-patch version: 2.26.12-12099-802 (2df23a36)
-patch date: 2026-12-29 01:40:59 UTC (+00:00)
+patch version: 2.26.12-12100-802 (90a6f65a)
+patch date: 2026-12-31 05:48:54 UTC (+00:00)
 ---
 diff --git a/CMakeLists.txt b/CMakeLists.txt
 index f5fe90a2..4c031a4f 100644
@@ -452,7 +452,7 @@ index 4cda2edd..6cd27dae 100644
  
  #endif
 diff --git a/globals.h b/globals.h
-index a15321c0..b2ea650b 100644
+index 0e275f73..67111616 100644
 --- a/globals.h
 +++ b/globals.h
 @@ -368,9 +368,9 @@
@@ -465,7 +465,7 @@ index a15321c0..b2ea650b 100644
 -#define BOARD_URL				"https://board.streamboard.tv"
 +#define BOARD_URL				"https://github.com/oscam-mirror/oscam-emu/discussions"
  #ifndef CS_VERSION
- #define CS_VERSION				"2.26.12-12099"
+ #define CS_VERSION				"2.26.12-12100"
  #endif
 @@ -407,14 +407,18 @@
  #define CS_ECM_RINGBUFFER_MAX	0x10	// max size for ECM last responsetimes ringbuffer. Keep this set to power of 2 values!
@@ -11798,7 +11798,7 @@ index a506c273..9217b701 100644
  										if(ok == 0)
  										{
 diff --git a/module-webif.c b/module-webif.c
-index 71adea7d..a2d47a01 100644
+index da52045e..5b825549 100644
 --- a/module-webif.c
 +++ b/module-webif.c
 @@ -272,8 +272,9 @@ static void tpl_add_group_limit_vars(struct templatevars *vars)
@@ -11952,7 +11952,7 @@ index 71adea7d..a2d47a01 100644
  		}
  
  		if(csystem)
-@@ -10222,7 +10286,11 @@ static int32_t readRequest(FILE * f, IN_ADDR_T in, char **result, int8_t forcePl
+@@ -10230,7 +10294,11 @@ static int32_t readRequest(FILE * f, IN_ADDR_T in, char **result, int8_t forcePl
  	int32_t fd;
  	int8_t allocation_failed = 0;
  	struct timespec deadline;
